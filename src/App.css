@@ -1,0 +1,98 @@
+/* Contenedor principal */
+.perfil-contenedor {
+  min-height: 100vh; /* ocupa toda la altura de la pantalla */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+
+  /* Fondo */
+  background-image: url("./fondo_negro.jpg");
+  background-size: cover;     
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Tarjeta del perfil */
+.perfil-tarjeta {
+  background-color: #edf0f3;
+  box-shadow: 5px 8px 16px rgb(122, 122, 122);
+  padding-top: 40px;
+  width: 60%;
+  border-radius: 16px;
+}
+
+/* Imagen de perfil */
+.perfil-imagen {
+  width: 140px;
+  height: 200px;
+  border-radius: 10%;
+  object-fit: fill;
+  padding: 1px;
+  box-shadow: 5px 8px 16px rgba(135, 134, 134, 0.759);
+}
+
+/* Nombre */
+.perfil-nombre {
+  font-size: 24px;
+  color: #343a40;
+}
+
+/* Encabezados de seccion*/
+.perfil-seccion {
+  background-color: #888a8b;
+  color: white;
+  font-size: 15px;
+  object-fit: fill;
+  padding: 1px;
+  padding-left: 20px;
+}
+
+/* Info adicional */
+.perfil-info {
+  background-color: #edf0f3;
+  font-size: 15px;
+  color: #605f5f;
+  object-fit: fill;
+  padding: 1px;
+}
+
+/* Imagen de pasatiempos */
+.perfil-pasatiempo {
+  width: 200px;
+  height: 100px;
+  border-radius: 16px;
+  object-fit:fill;
+  margin-top: 15px;
+}
+
+/* Imagen de pasatiempos */
+.perfil-color {
+  width: 100px;
+  height: 50px;
+  border-radius: 16px;
+  border-color: #605f5f;
+  border-style: solid;
+  border-width: 1px;
+  object-fit:fill;
+  margin-top: 15px;
+}
+
+/* Botón */
+.perfil-boton {
+  margin-top: 30px;
+  background-color: #677d6a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.perfil-boton:hover {
+  background-color: #d6bd98;
+}
